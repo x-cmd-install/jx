@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 19 | 19 | 1 | 0 | 0 | 32 |
-| last60d | 2026-10-16 | 29 | 29 | 1 | 0 | 0 | 58 |
-| 90d | 2026-09-16 | 43 | 39 | 5 | 0 | 0 | 68 |
-| last180d | 2026-06-18 | 100 | 133 | 5 | 0 | 5 | 278 |
-| 360d | 2025-12-20 | 100 | 172 | 6 | 3 | 6 | 353 |
-| last720d | 2024-12-25 | 100 | 333 | 6 | 6 | 6 | 683 |
+| 30d | 2026-11-16 | 19 | 19 | 0 | 0 | 0 | 32 |
+| last60d | 2026-10-17 | 29 | 29 | 1 | 0 | 0 | 58 |
+| 90d | 2026-09-17 | 40 | 39 | 5 | 0 | 0 | 68 |
+| last180d | 2026-06-19 | 100 | 133 | 5 | 0 | 5 | 278 |
+| 360d | 2025-12-21 | 100 | 172 | 6 | 3 | 6 | 353 |
+| last720d | 2024-12-26 | 100 | 333 | 6 | 6 | 6 | 683 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for jx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:43:37Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:07:52Z._
