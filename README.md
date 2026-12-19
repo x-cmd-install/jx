@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,693 · **Forks**: 785 · **Open issues**: 4,187 · **Contributors**: 40
+- **Stars**: 4,693 · **Forks**: 784 · **Open issues**: 4,187 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 19 | 16 | 0 | 0 | 0 | 32 |
-| last60d | 2026-10-19 | 29 | 29 | 1 | 0 | 0 | 58 |
-| 90d | 2026-09-19 | 33 | 33 | 5 | 0 | 0 | 68 |
-| last180d | 2026-06-21 | 100 | 133 | 5 | 0 | 5 | 278 |
-| 360d | 2025-12-23 | 100 | 172 | 6 | 3 | 6 | 353 |
-| last720d | 2024-12-28 | 100 | 333 | 6 | 6 | 6 | 683 |
+| 30d | 2026-11-19 | 16 | 16 | 0 | 0 | 0 | 32 |
+| last60d | 2026-10-20 | 29 | 29 | 1 | 0 | 0 | 58 |
+| 90d | 2026-09-20 | 33 | 33 | 5 | 0 | 0 | 68 |
+| last180d | 2026-06-22 | 100 | 133 | 5 | 0 | 5 | 278 |
+| 360d | 2025-12-24 | 100 | 172 | 6 | 3 | 6 | 353 |
+| last720d | 2024-12-29 | 100 | 333 | 6 | 6 | 6 | 683 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for jx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:32Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:49Z._
