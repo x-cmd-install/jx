@@ -1,3 +1,12 @@
+- repo: scoop
+  subrepo: main
+  binname: jx
+  visiblename: jx
+  version: 3.17.155
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: jx
   binname: jx
@@ -65,6 +74,17 @@
     - wael.nasreddine@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: jx
+  visiblename: jx
+  version: 3.17.80
+  origversion: null
+  status: outdated
+  summary: Command line tool for installing and using Jenkins X
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: jx
   visiblename: jx
@@ -76,12 +96,15 @@
     - wael.nasreddine@gmail.com
   licenses:
     - Apache-2.0
-- repo: scoop
-  subrepo: main
+- repo: vaur
+  srcname: jx
   binname: jx
   visiblename: jx
-  version: 3.17.129
-  origversion: null
-  status: newest
+  version: 3.16.35
+  origversion: 3.16.35-1
+  status: outdated
+  summary: Command line tool for working with Jenkins X
+  maintainers:
+    - arth@aur
   licenses:
-    - Apache-2.0
+    - Apache
