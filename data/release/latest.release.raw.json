@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 932,
       "digest": "sha256:74b30b8b9ece6648a7bb7d07232c52c0d4a78b97c654ff33fb7efa186fccb769",
-      "download_count": 37,
+      "download_count": 75,
       "created_at": "2026-12-23T22:32:48Z",
       "updated_at": "2026-12-23T22:32:48Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9728,
       "digest": "sha256:56c9b1bcaec84774b98a58e273d36d031eb2ea91ef79d75053a1cad0074314a5",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-23T22:32:50Z",
       "updated_at": "2026-12-23T22:32:51Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 34437558,
       "digest": "sha256:017009537b8b122f30e210149a1fb34f9c4b5b8fa53d7bfc45e1a5ea3ad9e3ac",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-23T22:32:43Z",
       "updated_at": "2026-12-23T22:32:47Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-darwin-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 33112570,
       "digest": "sha256:21977edd0a1225f0809626c6cdc9fd8860074eb3402f9530439edc2363ed24bc",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T22:32:46Z",
       "updated_at": "2026-12-23T22:32:48Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-darwin-arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 32047787,
       "digest": "sha256:d974d716fb1d7101d63c7464fe1ece79de6827ab27d8736eb757155f8fadd6c6",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-23T22:32:43Z",
       "updated_at": "2026-12-23T22:32:45Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-linux-amd64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 32606320,
       "digest": "sha256:c0ee2730d2e7f6fc6bbe67f2818fb471a5ec1efa822ecb14677f7c72fcf1c5f3",
-      "download_count": 14,
+      "download_count": 36,
       "created_at": "2026-12-23T22:32:43Z",
       "updated_at": "2026-12-23T22:32:45Z",
       "browser_download_url": "https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-windows-amd64.zip"

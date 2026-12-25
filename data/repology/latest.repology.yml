@@ -1,12 +1,3 @@
-- repo: scoop
-  subrepo: main
-  binname: jx
-  visiblename: jx
-  version: 3.17.155
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
 - repo: aur
   srcname: jx
   binname: jx
@@ -94,6 +85,15 @@
   summary: Command line tool for installing and using Jenkins X
   maintainers:
     - wael.nasreddine@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: scoop
+  subrepo: main
+  binname: jx
+  visiblename: jx
+  version: 3.17.155
+  origversion: null
+  status: newest
   licenses:
     - Apache-2.0
 - repo: vaur
