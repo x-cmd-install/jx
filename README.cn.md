@@ -48,7 +48,7 @@ x install jx
 
 ## 流行度
 
-- **Star**: 4,691 · **Fork**: 784 · **开放 issue**: 4,187 · **贡献者**: 40
+- **Star**: 4,691 · **Fork**: 783 · **开放 issue**: 4,187 · **贡献者**: 40
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install jx
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 26 | 22 | 0 | 0 | 0 | 48 |
-| last60d | 2026-10-26 | 35 | 31 | 1 | 0 | 0 | 66 |
-| 90d | 2026-09-26 | 43 | 38 | 1 | 0 | 0 | 83 |
-| last180d | 2026-06-28 | 100 | 129 | 1 | 0 | 4 | 256 |
-| 360d | 2025-12-30 | 100 | 182 | 2 | 3 | 6 | 373 |
-| last720d | 2025-01-04 | 100 | 343 | 2 | 6 | 6 | 703 |
+| 30d | 2026-11-26 | 26 | 22 | 0 | 0 | 0 | 48 |
+| last60d | 2026-10-27 | 35 | 31 | 1 | 0 | 0 | 66 |
+| 90d | 2026-09-27 | 43 | 38 | 1 | 0 | 0 | 83 |
+| last180d | 2026-06-29 | 100 | 125 | 1 | 0 | 4 | 256 |
+| 360d | 2025-12-31 | 100 | 182 | 2 | 3 | 6 | 373 |
+| last720d | 2025-01-05 | 100 | 343 | 2 | 6 | 6 | 703 |
 
 ## Release 资产
 
@@ -92,14 +92,6 @@ x install jx
 | [jx-windows-amd64.zip.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-windows-amd64.zip.sbom.json.sigstore.json) | 9.9 KiB | `native/win/x64` |
 | [jx-windows-amd64.zip.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.155/jx-windows-amd64.zip.sigstore.json) | 9.8 KiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/jx) 上共有 **10** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `3.17.80` | ⚠️ outdated |
-
 ## 改进这些数据
 
 jx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +101,4 @@ jx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:14:37Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:42:51Z._
