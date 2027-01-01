@@ -42,55 +42,55 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.17.169` (2026-12-30)
-- **Last commit**: 2026-12-30
+- **Latest**: `v3.17.170` (2027-01-01)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 4,691 · **Forks**: 783 · **Open issues**: 4,187 · **Contributors**: 40
+- **Stars**: 4,692 · **Forks**: 783 · **Open issues**: 4,187 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 3757 · **Merged PRs**: 4378 · **Open PRs**: 4 · **Closed issues**: 4049 · **Open issues**: 138 · **Commits**: 13111
+- **Releases**: 3758 · **Merged PRs**: 4379 · **Open PRs**: 4 · **Closed issues**: 4049 · **Open issues**: 138 · **Commits**: 13113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 39 | 35 | 1 | 0 | 0 | 74 |
-| last60d | 2026-11-01 | 49 | 45 | 2 | 0 | 0 | 90 |
-| 90d | 2026-10-02 | 57 | 50 | 2 | 0 | 0 | 109 |
-| last180d | 2026-07-04 | 100 | 134 | 2 | 0 | 4 | 276 |
-| 360d | 2026-01-05 | 100 | 196 | 3 | 3 | 5 | 401 |
-| last720d | 2025-01-10 | 100 | 356 | 3 | 6 | 6 | 731 |
+| 30d | 2026-12-02 | 40 | 36 | 1 | 0 | 0 | 76 |
+| last60d | 2026-11-02 | 50 | 45 | 2 | 0 | 0 | 92 |
+| 90d | 2026-10-03 | 58 | 51 | 2 | 0 | 0 | 111 |
+| last180d | 2026-07-05 | 100 | 135 | 2 | 0 | 4 | 278 |
+| 360d | 2026-01-06 | 100 | 197 | 3 | 3 | 5 | 403 |
+| last720d | 2025-01-11 | 100 | 357 | 3 | 6 | 6 | 733 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jx-checksums.txt](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-checksums.txt) | 932 B | `other` |
-| [jx-checksums.txt.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-checksums.txt.sigstore.json) | 9.6 KiB | `other` |
-| [jx-darwin-amd64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-amd64.tar.gz) | 32.8 MiB | `native/darwin/x64` |
-| [jx-darwin-amd64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-amd64.tar.gz.sbom.json) | 138.0 KiB | `native/darwin/x64` |
-| [jx-darwin-amd64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-amd64.tar.gz.sbom.json.sigstore.json) | 9.8 KiB | `native/darwin/x64` |
-| [jx-darwin-amd64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-amd64.tar.gz.sigstore.json) | 9.6 KiB | `native/darwin/x64` |
-| [jx-darwin-arm64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
-| [jx-darwin-arm64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-arm64.tar.gz.sbom.json) | 138.0 KiB | `native/darwin/arm64` |
-| [jx-darwin-arm64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-arm64.tar.gz.sbom.json.sigstore.json) | 9.8 KiB | `native/darwin/arm64` |
-| [jx-darwin-arm64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-darwin-arm64.tar.gz.sigstore.json) | 9.9 KiB | `native/darwin/arm64` |
-| [jx-linux-amd64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-amd64.tar.gz) | 30.6 MiB | `native/linux/x64` |
-| [jx-linux-amd64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-amd64.tar.gz.sbom.json) | 137.9 KiB | `native/linux/x64` |
-| [jx-linux-amd64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-amd64.tar.gz.sbom.json.sigstore.json) | 9.7 KiB | `native/linux/x64` |
-| [jx-linux-amd64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-amd64.tar.gz.sigstore.json) | 9.7 KiB | `native/linux/x64` |
-| [jx-linux-arm64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-arm64.tar.gz) | 28.4 MiB | `native/linux/arm64` |
-| [jx-linux-arm64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-arm64.tar.gz.sbom.json) | 137.9 KiB | `native/linux/arm64` |
-| [jx-linux-arm64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-arm64.tar.gz.sbom.json.sigstore.json) | 9.7 KiB | `native/linux/arm64` |
-| [jx-linux-arm64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-linux-arm64.tar.gz.sigstore.json) | 9.8 KiB | `native/linux/arm64` |
-| [jx-windows-amd64.zip](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-windows-amd64.zip) | 31.1 MiB | `native/win/x64` |
-| [jx-windows-amd64.zip.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-windows-amd64.zip.sbom.json) | 140.8 KiB | `native/win/x64` |
-| [jx-windows-amd64.zip.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-windows-amd64.zip.sbom.json.sigstore.json) | 9.7 KiB | `native/win/x64` |
-| [jx-windows-amd64.zip.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.169/jx-windows-amd64.zip.sigstore.json) | 10.0 KiB | `native/win/x64` |
+| [jx-checksums.txt](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-checksums.txt) | 932 B | `other` |
+| [jx-checksums.txt.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [jx-darwin-amd64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-amd64.tar.gz) | 32.8 MiB | `native/darwin/x64` |
+| [jx-darwin-amd64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-amd64.tar.gz.sbom.json) | 138.0 KiB | `native/darwin/x64` |
+| [jx-darwin-amd64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-amd64.tar.gz.sbom.json.sigstore.json) | 9.7 KiB | `native/darwin/x64` |
+| [jx-darwin-amd64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-amd64.tar.gz.sigstore.json) | 9.6 KiB | `native/darwin/x64` |
+| [jx-darwin-arm64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
+| [jx-darwin-arm64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-arm64.tar.gz.sbom.json) | 138.0 KiB | `native/darwin/arm64` |
+| [jx-darwin-arm64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-arm64.tar.gz.sbom.json.sigstore.json) | 9.7 KiB | `native/darwin/arm64` |
+| [jx-darwin-arm64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-darwin-arm64.tar.gz.sigstore.json) | 9.6 KiB | `native/darwin/arm64` |
+| [jx-linux-amd64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-amd64.tar.gz) | 30.6 MiB | `native/linux/x64` |
+| [jx-linux-amd64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-amd64.tar.gz.sbom.json) | 137.9 KiB | `native/linux/x64` |
+| [jx-linux-amd64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-amd64.tar.gz.sbom.json.sigstore.json) | 9.6 KiB | `native/linux/x64` |
+| [jx-linux-amd64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-amd64.tar.gz.sigstore.json) | 9.7 KiB | `native/linux/x64` |
+| [jx-linux-arm64.tar.gz](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-arm64.tar.gz) | 28.4 MiB | `native/linux/arm64` |
+| [jx-linux-arm64.tar.gz.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-arm64.tar.gz.sbom.json) | 137.9 KiB | `native/linux/arm64` |
+| [jx-linux-arm64.tar.gz.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-arm64.tar.gz.sbom.json.sigstore.json) | 9.6 KiB | `native/linux/arm64` |
+| [jx-linux-arm64.tar.gz.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-linux-arm64.tar.gz.sigstore.json) | 9.7 KiB | `native/linux/arm64` |
+| [jx-windows-amd64.zip](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-windows-amd64.zip) | 31.1 MiB | `native/win/x64` |
+| [jx-windows-amd64.zip.sbom.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-windows-amd64.zip.sbom.json) | 140.8 KiB | `native/win/x64` |
+| [jx-windows-amd64.zip.sbom.json.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-windows-amd64.zip.sbom.json.sigstore.json) | 9.6 KiB | `native/win/x64` |
+| [jx-windows-amd64.zip.sigstore.json](https://github.com/jenkins-x/jx/releases/download/v3.17.170/jx-windows-amd64.zip.sigstore.json) | 9.6 KiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -101,4 +101,4 @@ Install metadata for jx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:30Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:33Z._
